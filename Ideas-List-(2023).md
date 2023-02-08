@@ -48,11 +48,20 @@ New comers aren't able to find the setup information they need to install and ge
 
 _Community members are encouraged to sign up to help with specific tasks, for example:_
 
-@zoras, can help onboarding technical writers to our discussion groups
-@username, can help with answering questions about our tests
-@username, happy to review docs pull requests
-@username, can walk through current contribution process with technical writer
+* @zoras, can help onboarding technical writers to our discussion groups
+* @username, can help with answering questions about our tests
+* @username, happy to review docs pull requests
+* @username, can walk through current contribution process with technical writer
 
 **Contact info**
 
 Technical writers interested in working on this project should send an email to saroj@zoras.me. Please include links to your technical writing work or portfolio/résumé/CV.
+
+
+***
+
+[For contributors] Propose Your Own?
+If nothing on this list interests you, you can always propose your own. Ask a person who is a candidate of the mentor and send an email to Saroj [saroj@zoras.me](mailto:saroj@zoras.me) about the project plan and mentor's recommendation.
+
+[For mentor candidates] Propose your project?
+Please ask Saroj [saroj@zoras.me](mailto:saroj@zoras.me) about it and add your project in this project. Any Ruby-related projects (interpreter, eco-system, documentation, ...) are welcome.
