@@ -1,6 +1,8 @@
 Welcome to the Wiki for the Ruby Google Season of Docs project!
 
-Most of the time our projects lack documentation in some places or the existing ones are outdated. This often becomes the stumbling block for newcomers as they are stuck or held back in time with old documentation. `Google Season of Docs` provides support for open source projects to improve their _***documentation***_ and gives professional technical writers an opportunity to gain experience in open source.
+Most of the time our projects lack documentation in some places or the existing ones are outdated. This often becomes the stumbling block for newcomers as they are stuck or held back in time with old/no documentation. Due to outdated/lack of documentation, even experienced developers have to re-learn by experimenting as [human memory is of transient nature](https://en.wikipedia.org/wiki/Forgetting_curve). 
+
+`Google Season of Docs` provides support for open source projects to improve their _***documentation***_ and gives professional technical writers an opportunity to gain experience in open source.
 
 For more information check out:
 
