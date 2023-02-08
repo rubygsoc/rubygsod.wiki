@@ -6,6 +6,14 @@ For more information check out:
 
 * [[Ideas List (2023)]]: A list of potential GSoD projects for various Ruby applications and libraries
 
-### Important dates
+### General timeline
+
+* February 15 - March 24 : 	Open source organizations apply to take part in Google Season of Docs
+* March 31 :                    Google publishes the list of accepted organizations, along with their project proposals and doc development can begin.
+* May 10 :                      Technical writer hiring deadline
+* June 14 :                     Organization administrators begin to submit monthly evaluations to report on the status of their project.
+* November 6 - 21 :             Organization administrators submit their case study and final project evaluation.
+* December 5 :                  Google publishes the 2023 case studies and aggregate project data.
+* May 1, 2024  :                Organizations begin to participate in post-program followup surveys.
 
 You can find the timeline for [GSoD 2023](https://opensource.googleblog.com/2023/01/announcing-google-season-of-docs-2023.html) here https://developers.google.com/season-of-docs/docs/timeline
