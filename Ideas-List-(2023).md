@@ -25,11 +25,10 @@ New comers aren't able to find the setup information they need to install and ge
 
 **Hints on where to start**
 
-* https://bugs.ruby-lang.org/issues/19325
+* https://github.com/ruby/ruby/blob/master/doc/windows.md
+* Convert unofficial documentation from Japanese which uses vcpkg - https://gist.github.com/unak/54d68e1b7b96864457c116123a75eace
 * https://github.com/railsinstaller/railsinstaller-windows#railsinstaller
 * https://bugs.ruby-lang.org/projects/ruby-master/activity?from=2023-01-10
-* https://github.com/ruby/ruby/blob/master/win32/README.win32
-* Convert unofficial documentation from Japanese which uses vcpkg - https://gist.github.com/unak/54d68e1b7b96864457c116123a75eace
 
 **How would we measure success?**
 
@@ -49,13 +48,13 @@ New comers aren't able to find the setup information they need to install and ge
 _Community members are encouraged to sign up to help with specific tasks, for example:_
 
 * [@zoras](https://github.com/zoras), can help onboarding technical writers to our discussion groups
-* @username, can help with answering questions about our tests
-* @username, happy to review docs pull requests
-* @username, can walk through current contribution process with technical writer
+* [@ioquatix](https://github.com/ioquatix), can help with answering questions about our tests
+* [@hsbt](https://github.com/hsbt), happy to review docs pull requests
+* [@ioquatix](https://github.com/ioquatix), can walk through current contribution process with technical writer
 
 **Contact info**
 
-Technical writers interested in working on this project should send an email to saroj@zoras.me. Please include links to your technical writing work or portfolio/résumé/CV.
+Technical writers interested in working on this project should contact [@ioquatix](https://github.com/ioquatix). Please include links to your technical writing work or portfolio/résumé/CV.
 
 
 ***
