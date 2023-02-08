@@ -48,7 +48,7 @@ New comers aren't able to find the setup information they need to install and ge
 
 _Community members are encouraged to sign up to help with specific tasks, for example:_
 
-* @zoras, can help onboarding technical writers to our discussion groups
+* [@zoras](https://github.com/zoras), can help onboarding technical writers to our discussion groups
 * @username, can help with answering questions about our tests
 * @username, happy to review docs pull requests
 * @username, can walk through current contribution process with technical writer
