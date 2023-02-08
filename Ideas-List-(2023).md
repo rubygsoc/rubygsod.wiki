@@ -4,7 +4,7 @@ Every Google Season of Docs project begins with a [project idea](https://develop
 * The documentation that might solve this problem (“We want to create a quickstart doc and installation guide for Windows users”).
 * How you’ll measure the success of your documentation (“With a good quickstart, we expect to see 50% fewer issues opened about Windows installation problems.”).
 * What skills your technical writer would need (break down into “must have” and “nice to have” categories. “Must have: access Windows machine to test instructions”).
-* What volunteer help is needed from community members (“need help onboarding technical writers to our discussion groups”) and links to where the community can discuss the proposal.
+* What volunteer help is needed from community members (“need help onboarding technical writers to our discussion groups”) and links to where the community can discuss the proposal.)
 * Most importantly, include a way for interested technical writers to reach you and ask questions!
 
 The following ideas are for [GSoD 2023](https://opensource.googleblog.com/2023/01/announcing-google-season-of-docs-2023.html).
@@ -12,3 +12,47 @@ The following ideas are for [GSoD 2023](https://opensource.googleblog.com/2023/0
 ***
 
 ## Ruby Interpreter (MRI)
+
+### Project Idea: Create a quickstart doc and detailed ruby installation guide for Windows users
+
+**Problem**
+
+Users on Windows don’t have clear guidance of how to install Ruby. We want to create a quickstart doc and installation guide for Windows users.
+
+Ruby adaptation from windows users is falling ever more behind as it is harder to install ruby on windows OS. Googling 'percent of windows vs other operating systems' and it shows windows has a share of 76%. Ceding that users to python and other programming languages has to be one of the reasons python continues get more market share from Ruby. With better documentation, installing ruby on windows can be made much easier for newcomers.
+
+New comers aren't able to find the setup information they need to install and get started with ruby on windows. Some processes (such as installing ruby on windows using vcpkg) aren't well documented.
+
+**Hints on where to start**
+
+* https://bugs.ruby-lang.org/issues/19325
+* https://github.com/railsinstaller/railsinstaller-windows#railsinstaller
+* https://bugs.ruby-lang.org/projects/ruby-master/activity?from=2023-01-10
+* https://github.com/ruby/ruby/blob/master/win32/README.win32
+* Convert unofficial documentation from Japanese which uses vcpkg - https://gist.github.com/unak/54d68e1b7b96864457c116123a75eace
+
+**How would we measure success?**
+
+* With a good quickstart, we expect to see more adoption of Ruby from windows users.
+* Increase in the number of new users from windows OS
+* Increase in the number of new non-code contributors (by making it easier to contribute to docs or tests)
+* Decrease in the number of issues raised with installing ruby on windows
+
+**What skills would a technical writer need to work on this project?**
+
+* **Must have**: Familiarity with GitHub (or willingness to work through GitHub tutorials)
+* **Must have**: Access to Windows machine in order to test instructions.
+* **Nice to have**: Familiarity with our test runner, in order to run our tests and update the documentation for doing so
+
+**Volunteers**
+
+_Community members are encouraged to sign up to help with specific tasks, for example:_
+
+@zoras, can help onboarding technical writers to our discussion groups
+@username, can help with answering questions about our tests
+@username, happy to review docs pull requests
+@username, can walk through current contribution process with technical writer
+
+**Contact info**
+
+Technical writers interested in working on this project should send an email to saroj@zoras.me. Please include links to your technical writing work or portfolio/résumé/CV.
