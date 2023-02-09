@@ -4,6 +4,10 @@ Most of the time our projects lack documentation in some places or the existing 
 
 `Google Season of Docs` provides support for open source projects to improve their _***documentation***_ and gives professional technical writers an opportunity to gain experience in open source.
 
+### How does GSoD work?
+
+Google Season of Docs allows open source organizations to apply for a [grant based](https://developers.google.com/season-of-docs/docs/org-payments) on their documentation needs. If selected, the open source organizations use their grant to directly [hire a technical writer](https://developers.google.com/season-of-docs/docs/tech-writer-selection) to complete their documentation project. Organizations have up to six months to complete their documentation project.
+
 For more information check out:
 
 * [[Ideas List (2023)]]: A list of potential GSoD projects for various Ruby applications and libraries
