@@ -28,6 +28,7 @@ New comers aren't able to find the setup information they need to install and ge
 * https://github.com/ruby/ruby/blob/master/doc/windows.md
 * Convert unofficial documentation from Japanese which uses vcpkg - https://gist.github.com/unak/54d68e1b7b96864457c116123a75eace
 * https://rubyinstaller.org/
+* https://www.hanselman.com/blog/ruby-on-rails-on-windows-is-not-just-possible-its-fabulous-using-wsl2-and-vs-code
 * https://bugs.ruby-lang.org/projects/ruby-master/activity?from=2023-01-10
 
 **How would we measure success?**
