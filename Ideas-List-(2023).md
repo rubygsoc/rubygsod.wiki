@@ -71,7 +71,7 @@ Technical writers interested in working on this project should contact [@ioquati
 ***
 
 [For contributors] Propose Your Own?
-If nothing on this list interests you, you can always propose your own. Ask a person who is a candidate of the mentor and send an email to Saroj [saroj@zoras.me](mailto:saroj@zoras.me) about the project plan and mentor's recommendation.
+If nothing on this list interests you, you can always propose your own. Ask a person who is a candidate of the mentor and send an email to Saroj [saroj@zoras.me](mailto:saroj@zoras.me) about the project plan and mentor's recommendation. Interested technical writers can post their details [here as well](https://github.com/google/season-of-docs/blob/main/2023-participants/interested-technical-writers.md)
 
 [For mentor candidates] Propose your project?
 Please ask Saroj [saroj@zoras.me](mailto:saroj@zoras.me) about it and add your project in this project. Any Ruby-related projects (interpreter, eco-system, documentation, ...) are welcome.
