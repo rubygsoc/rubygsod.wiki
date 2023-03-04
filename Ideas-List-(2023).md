@@ -31,6 +31,16 @@ New comers aren't able to find the setup information they need to install and ge
 * https://www.hanselman.com/blog/ruby-on-rails-on-windows-is-not-just-possible-its-fabulous-using-wsl2-and-vs-code
 * https://bugs.ruby-lang.org/projects/ruby-master/activity?from=2023-01-10
 
+**What is the expected outcome at the end of GSoD 2023?**
+
+The technical writer should produce multiple guides on how to setup all the tools necessary and instal Ruby on windows so that even a noob can follow along easily. There are various ways of installing ruby on windows using:
+
+1. mswin, VC++, nmake, vcpkg etc
+1. mingw-ucrt, mingw-msvcrt
+1. rubyinstaller, msys2
+1. wsl2
+1. others
+
 **How would we measure success?**
 
 * With a good quickstart, we expect to see more adoption of Ruby from windows users.
