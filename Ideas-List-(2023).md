@@ -31,7 +31,7 @@ New comers aren't able to find the setup information they need to install and ge
 * https://www.hanselman.com/blog/ruby-on-rails-on-windows-is-not-just-possible-its-fabulous-using-wsl2-and-vs-code
 * https://bugs.ruby-lang.org/projects/ruby-master/activity?from=2023-01-10
 
-**What is the expected outcome at the end of GSoD 2023?**
+**What is the expected outcome at the end of GSoD 2023?** <a id="expectation"></a>
 
 The technical writer should produce multiple guides on how to setup all the tools necessary and instal Ruby on windows so that even a noob can follow along easily. There are various ways of installing ruby on windows using:
 
