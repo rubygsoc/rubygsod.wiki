@@ -9,11 +9,14 @@ Every Google Season of Docs project begins with a [project idea](https://develop
 
 The following ideas are for [GSoD 2023](https://opensource.googleblog.com/2023/01/announcing-google-season-of-docs-2023.html).
 
+* [Ideas for the standard Ruby Interpreter (MRI)](#mri)
+* [Ideas for Hotwire](#hotwire)
+
 ***
 
-## Ruby Interpreter (MRI)
+## Ruby Interpreter (MRI) <a id="mri"></a>
 
-### Project Idea: Create a quickstart doc and detailed ruby installation guide for Windows users
+### Project Idea: Create a quickstart doc and detailed documentation as well as ruby installation guide for Windows users
 
 **Problem**
 
@@ -67,6 +70,39 @@ _Community members are encouraged to sign up to help with specific tasks, for ex
 
 Technical writers interested in working on this project should contact [@ioquatix](https://github.com/ioquatix). Please include links to your technical writing work or portfolio/résumé/CV.
 
+
+***
+
+
+
+## Hotwire <a id="hotwire"></a>
+
+### Project Idea: Create a quickstart doc and detailed documentation as well as guide for installing and using Hotwire with Turbo and Stimulus
+
+**Problem**
+
+Hotwire is a collection of tools introduced in Rails 7 to reduce javascript use on frontend. Although it is promising, it has zero guide or documentation on it's official website [Hotwired.dev](https://hotwired.dev).
+
+People who want to try it out are often left frustated like this:
+
+[https://twitter.com/ncphi/status/1634151453328658433](https://twitter.com/ncphi/status/1634151453328658433)
+> Hotwired seemed really neat, but I was never able to realize that feeling your talking about. I spent most of the time crawling. I think the core problem was the docs. I really struggled to make anything work. Y’all need a 
+[@sarah11918](https://twitter.com/sarah11918) to help make it more accessible to new people
+
+Documentation for Hotwire will make it easier for newcomers to adopt the new tools and make it easier for developers to lookup method documentations.
+
+**What is the expected outcome at the end of GSoD 2023?** <a id="expectation"></a>
+
+* Documentation for Hotwire
+
+**Hints on where to start**
+
+* https://www.hotrails.dev/turbo-rails
+* https://www.honeybadger.io/blog/hotwire-rails/
+
+**Volunteers**
+
+* Looking for volunteers to mentor
 
 ***
 
