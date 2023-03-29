@@ -102,7 +102,9 @@ Documentation for Hotwire will make it easier for newcomers to adopt the new too
 
 **Volunteers**
 
-* Looking for volunteers to mentor
+_Community members are encouraged to sign up to help with specific tasks, for example:_
+
+* [@mjc-gh](https://github.com/mjc-gh), found a ton of success on multiple apps now with Hotwire and Turbo.
 
 ***
 
