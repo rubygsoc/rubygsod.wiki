@@ -104,6 +104,7 @@ Documentation for Hotwire will make it easier for newcomers to adopt the new too
 
 _Community members are encouraged to sign up to help with specific tasks, for example:_
 
+* [@zoras](https://github.com/zoras), can help onboarding technical writers to our discussion groups
 * [@mjc-gh](https://github.com/mjc-gh), found a ton of success on multiple apps now with Hotwire and Turbo.
 
 ***
